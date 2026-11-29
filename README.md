@@ -33,7 +33,8 @@
 </p>
 
 <p align="center">
-  <a href="https://lazyforwork.aicreatehome.com/creatures/"><img src="https://raw.githubusercontent.com/meggie321/meggie321/main/assets/creature-gallery.svg?v=2" width="48%" alt="神兽图签 · 青龙、白虎、朱雀、玄武与麒麟。" /></a>
+  <a href="https://lazyforwork.aicreatehome.com/creatures/"><img src="https://raw.githubusercontent.com/meggie321/meggie321/main/assets/creature-gallery.svg?v=3" width="48%" alt="神兽图签 · 青龙、白虎、朱雀、玄武与麒麟。" /></a>
+  <img src="https://raw.githubusercontent.com/meggie321/meggie321/main/assets/empty-slot.svg" width="48%" alt="" />
 </p>
 
 <p align="center">🎮 假装很忙：<a href="https://lazyforwork.aicreatehome.com/">在线试玩</a> &nbsp;·&nbsp; <a href="https://github.com/meggie321/lazyforwork">查看源码 / Fork</a></p>
